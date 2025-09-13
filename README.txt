@@ -1,12 +1,15 @@
 To Run:
 
 Install the Entropy package within R using Install > Install Package
+Make sure devtools, testthat and StatOrdPattHxC are all installed beforehand
+It may be necessary to run devtools::install_github("arey1911/StatOrdPattHxC")
+
 
 To run the tests, submit the following to R:
 
 > test_entropy()
 
-
+Note: There should be 5 passes and 1 failure
 ------------------------------------------------------------------------------------
 
 Discription of Files:
